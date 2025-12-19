@@ -1,0 +1,73 @@
+
+/* usecase of pseudo selectors */
+*{
+    margin: 0;
+    padding: 0;
+}
+
+p {
+  color: blue;
+  font-size: 14px;
+}
+
+.box {
+  border: 1px solid black;
+  padding: 10px;
+}
+
+#header {
+  background-color: gray;
+}
+
+h1, p{
+    font-size: 14px;
+    color: brown;
+}
+
+a{
+    color: blue;
+    text-decoration: none;
+}
+
+a:visited{
+    color: green;
+}
+
+a:hover{
+    color: red;
+}
+
+a:active{
+    color: yellow;
+}
+
+input:focus{
+    color: white;
+  background-color: black
+}
+
+/* usecase of CSS pseudo element selectors */
+p::first-letter {
+  font-weight: bold;
+  font-size: 40px;
+  color: brown;
+}
+
+p::first-line {
+  color: yellowgreen;
+}
+
+p::before {
+  content: " ";
+}
+
+p::after {
+  content: "-End";
+  color: blue;
+  font-style: italic;
+}
+
+p::selection {
+  background-color: rgb(132, 25, 182);
+  color: white;
+}
