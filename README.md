@@ -1,1 +1,1 @@
-CSS selectors and pseudo elements example 
+CSS selectors example 
